@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 16</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        .gallery {
+            display: grid;
+            gap: 1rem;
+            max-width: 90%;
+            margin: auto;
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .image {
+            width: 30vmax;
+            margin: 1rem;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            border: 0.5 cm solid black;
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery">
+       <div class="image" style="background-image: url('imagen1.jpg');"></div>
+       <div class="image" style="background-image: url('imagen2.jpg');"></div>
+       <div class="image" style="background-image: url('imagen3.jpg');"></div>
+       <div class="image" style="background-image: url('imagen4.jpg');"></div>
+    </div>
+</body>
+</html>
