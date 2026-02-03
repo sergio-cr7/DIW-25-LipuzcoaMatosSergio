@@ -1,0 +1,62 @@
+<!-- 
+ - Con el maquetado Flexbox construye esta página donde todo el cuerpo es una estructura felx. 
+    Las columnas tienen una estructura 1:2:1. Coloca los textos centrados, y para dar este aspecto puedes 
+    poner una altura mínima igual a la altura del port view. El titurlas está en negrita y tiene una altura 
+    de 24px, igual que el tamaño de la letra. Las columnas les puedes poner padding de 24px.
+    -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 41</title>
+    <style>
+        body {
+            display: flex;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        .columna {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .izquierda {
+            flex: 1;
+            background-color: #f2f2f2;
+        }
+
+        .central {
+            flex: 1;
+            background-color: #e0e0e0;
+        }
+
+        .derecha {
+            flex: 1;
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <div class="Columna izquierda">
+        <h1>Primera columna</h1>
+        <p>Parte de la izquierda</p>
+    </div>
+
+     <div class="Columna central">
+        <h1>Segunda columna</h1>
+        <p>Parte central</p>
+    </div>
+
+     <div class="Columna derecha">
+        <h1>Tercera columna</h1>
+        <p>Parte de la derecha</p>
+    </div>
+</body>
+</html>

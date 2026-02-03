@@ -1,0 +1,51 @@
+<!-- 
+ - Crea un layout de tarjetas de productos utilizando Flexbox que cumpla con los siguientes requisitos: 
+   - Estructura: 
+        - Debe haber un contenedor que albergue varias tareas.
+        - Cada tarjeta debe contener una imagen -->
+
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Ejercicio 37</title>
+            <style>
+                .container {
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: space-evenly;
+                }
+                .tarjeta {
+                    border: 1px solid black;
+                    margin: 10px;
+                    text-align: center;
+                }
+
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <div class="tarjeta">
+                    <h1>Título</h1>
+                    <p>Hola texto</p>
+                    <img src="https://placehod.co/200x200" alt="Imagen">
+                </div>
+                <div class="tarjeta">
+                    <h1>Título</h1>
+                    <p>Hola texto</p>
+                    <img src="https://placehod.co/200x200" alt="Imagen">
+                </div>
+                <div class="tarjeta">
+                    <h1>Título</h1>
+                    <p>Hola texto</p>
+                    <img src="https://placehod.co/200x200" alt="Imagen">
+                </div>
+                <div class="tarjeta">
+                    <h1>Título</h1>
+                    <p>Hola texto</p>
+                    <img src="https://placehod.co/200x200" alt="Imagen">
+                </div>
+            </div>
+        </body>
+        </html>

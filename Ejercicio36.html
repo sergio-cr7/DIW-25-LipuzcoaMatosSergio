@@ -1,0 +1,42 @@
+<!-- 
+ - Desarrolla una barra de navegación horizontal utilizando Flexbox que cumpla con los siguientes requisitos: 
+ - Estructura: 
+     - La barra de navegación debe contener un logotipo y un menú con enlaces.
+     - El logotipo debe estar alineado a la izquierda.
+     - El menú debe estar alineado a la derecha y sus elementos deben estar distribuidos horizontalmente.
+- Estilos: 
+     - La barra debe tener un fondo de color oscuro y los enlaces debenser de color claro.
+     - Al pasar el cursor sobre los enlaces, el color de fondo debe cambiar.
+     -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 36</title>
+    <style>
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: black;
+        }
+
+        .link:hover {
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="navigation">
+        <div class="logo"><img src="https://placehold.co/100x40"></div>
+        <div class="link">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+</body>
+</html>

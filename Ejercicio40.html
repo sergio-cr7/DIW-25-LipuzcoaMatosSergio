@@ -1,0 +1,91 @@
+<!-- 
+ - Crea una tabla de precios utilizando Flexbox que cumpla con los siguientes requisitos: 
+ - Estructura: 
+      - Un contenedor que incluye tres planes de precios.
+      - Cada plan debe contener un título, un precio, una lista de características y un botón.
+- Estilos: 
+      - Los planes deben mostrarse en columnas de igual ancho y altura.
+      - Debe hacer un espacio uniforme entre las columnas.
+      - El plan destacado debe tener estilos diferentes.
+      -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 40</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .pricing-table {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+            background-color: #f0f0f0;
+        }
+
+        .pricing-plan {
+            flex: 1 1 300px;
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-sizing: border-box;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .plan_title {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .plan_price {
+            font-size: 32px;
+            color: #3498db;
+            margin-bottom: 20px;
+        }
+
+        .plan_features {
+            padding: 0;
+            flex-grow: 1;
+            list-style: none;
+        }
+
+        .paln_features li {
+            margin-bottom: 10px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="pricing-table">
+        <div class="pricing-plan">
+            <h2 class="plan_title">Básico</h2>
+            <p class="plan_price">$9.99/mes</p>
+            <ul class="plan_features">
+                <li>Característica 1</li>
+                <li>Característica 2</li>
+                <li>Característica 3</li>
+            </ul>
+            <a href="#" class="plan_button">Comprar</a>
+        </div>
+        <div class="pricing-plan featured">
+            <h2 class="plan_title">Premium</h2>
+            <p class="plan_price">$19.99/mes</p>
+            <ul class="plan_featured">
+                <li>Característica A</li>
+                <li>Característica B</li>
+                <li>Característica C</li>
+            </ul>
+            <a href="#" class="plan_button">Comprar</a>
+        </div>
+    </div>
+</body>
+</html>

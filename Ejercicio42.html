@@ -1,0 +1,46 @@
+<!-- 
+ - Se trata de utilizar los estilos flexbox para maquetar el cuerpo de la página en forma dos columnas, 
+    donde la columna derecha tiene a su vez dos filas iguales. Las columnas se reparten el ancho en la relación 2:1, 
+     es decir, columna derecha será la mitad de la izquierda. 
+     Para ver la estructura de la página como la imagen dar al body un padding de 20px, y a las columnas uno de 24px -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+        }
+
+        .izquierda {
+            background-color: aquamarine;
+        }
+
+        .derecha {
+            display: flex;
+            flex: 1;
+        }
+
+        .row {
+            flex: 1;
+            border: black 1px solid;
+        }
+    </style>
+</head>
+<body>
+    <div class="izquierda">
+        <h1>Columna izquierda</h1>
+        <p>Parte de la izquierda</p>
+    </div>
+    <div class="derecha">
+        <h1>Columna derecha</h1>
+        <p>Parte de la derecha</p>
+    </div>
+    <div class="row">
+        <h1></h1>
+    </div>
+</body>
+</html>
